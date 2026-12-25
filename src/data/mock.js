@@ -25,7 +25,7 @@ export const menuData = {
       description: "marullë, lakër, karotë, domate, kastravec, djath, vezë, stek pule",
       descriptionEn: "lettuce, cabbage, carrot, tomato, cucumber, cheese, egg, chicken steak",
       descriptionMk : "марула, зелка, морков, домат, краставица, сирење, јајце, пилешки стек",
-      price: "240",
+      price: "250",
       featured: true
     },
     {
@@ -35,7 +35,7 @@ export const menuData = {
       description: "domate, kastravec, djath i bluar",
       descriptionEn: "tomato, cucumber, grated cheese",
       descriptionMk : "домати, краставица, мелено сирење ",
-      price: "150"
+      price: "160"
     },
     {
       id: 3,
@@ -44,7 +44,7 @@ export const menuData = {
       description: "domate, kastravec, spec, qepë, djath, ullinj",
       descriptionEn: "tomato, cucumber, pepper, onion, cheese, olives",
       descriptionMk : "домати, краставица, пиперка, кромид, сирење, маслинки",
-      price: "160"
+      price: "170"
     },
     {
       id: 4,
@@ -80,7 +80,7 @@ export const menuData = {
       description: "marullë, djath, domate, ullinj, qepë",
       descriptionEn: "lettuce, cheese, tomato, olives, onion",
       descriptionMk: "марула, сирење, домат, маслинки, кромид",
-      price: "240"
+      price: "250"
     },
     {
       id: 8,
@@ -89,7 +89,7 @@ export const menuData = {
       description: "domate, djath, kastravec, marullë, karotë, lakër",
       descriptionEn: "tomato, cheese, cucumber, lettuce, carrot, cabbage",
       descriptionMk : "домати, сирење, краставица, марула, морков, зелка",
-      price: "140"
+      price: "160"
     },
     {
       id: 9,
@@ -98,7 +98,7 @@ export const menuData = {
       description: "marullë, qepë, domate, djath, mish viçi, ullinj ",
       descriptionEn: "lettuce, onion, tomato, cheese, beef, olives",
       descriptionMk : "марула, кромид, домат, сирење, говедско месо, маслинки ",
-      price: "330"
+      price: "350"
     },
     {
       id: 10,
@@ -107,7 +107,7 @@ export const menuData = {
       description: "marullë, qepë, domate, djath, stek pule, ullinj ",
       descriptionEn: "lettuce, onion, tomato, cheese, chicken steak, olives",
       descriptionMk : "марула, кромид, домат, сирење, пилешки стек, маслинки",
-      price: "240"
+      price: "250"
     },
     {
       id: 11,
@@ -116,7 +116,7 @@ export const menuData = {
       description: "marullë, sherri, stek pule, parmezan, kubeti, sos majonezi",
       descriptionEn: "lettuce, cherry, chicken steak, parmesan, croutons, mayonnaise sauce",
       descriptionMk : "марула, шери, пилешки стек, пармезан, крутони, мајонез сос",
-      price: "240"
+      price: "250"
     },
     {
       id: 12,
@@ -125,7 +125,7 @@ export const menuData = {
       description: "domate, permezan, rukola",
       descriptionEn: "tomato, parmesan, arugula",
       descriptionMk : "домат, пармезан, рукола",
-      price: "240"
+      price: "250"
     }
   ],
   pasta: [
@@ -135,7 +135,7 @@ export const menuData = {
       description: "vaj ulliri, hudhër, spec, magdanos ",
       descriptionEn: "olive oil, garlic, pepper, parsley",
       descriptionMk : "маслиново масло, лук, пиперка, магдонос",
-      price: "260/300",
+      price: "280/330",
       featured: true
     },
     {
@@ -202,7 +202,7 @@ export const menuData = {
       description: "sos domatesh, mish i bluar, kaçkavall",
       descriptionEn: "tomato sauce, minced meat, yellow cheese",
       descriptionMk : "домат сос, мелено месо, кашкавал",
-      price: "300"
+      price: "330"
     },
     {
       id: 22,
@@ -210,7 +210,7 @@ export const menuData = {
       description: "sos domatesh, kërpudha, majdanos",
       descriptionEn: "tomato sauce, mushrooms, parsley",
       descriptionMk : "домат сос, печурки, магдонос",
-      price: "260/300"
+      price: "280/330"
     },
     {
       id: 23,
@@ -218,7 +218,7 @@ export const menuData = {
       description: "mish i bluar, sos domatesh, bechamel, kaçkavall",
       descriptionEn: "minced meat, tomato sauce, béchamel, yellow cheese",
       descriptionMk : "мелено месо, домат сос, бешамел, кашкавал",
-      price: "300"
+      price: "330"
     },
     {
       id: 24,
@@ -244,7 +244,7 @@ export const menuData = {
       description: "sos domatesh, kačkavall,suxhuk, salame, kërpudha, mish i thatë",
       descriptionEn: "tomato sauce,yellow cheese, sausage, salami, mushrooms, smoked meat",
       descriptionMk : "домат сос, кашкавал,колбас, салам, печурки, суво месо",
-      price: "280/340",
+      price: "280/350",
       featured: true
     },
     {
@@ -253,7 +253,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, salami (gjizël pule)",
       descriptionEn: "tomato sauce, yellow cheese, chicken breast salami",
       descriptionMk : "домат сос, кашкавал, пилешки салам",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 28,
@@ -261,7 +261,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, suxhuk (copë të djegësa)",
       descriptionEn: "tomato sauce, yellow cheese, sausage (non spicy)",
       descriptionMk : "домат сос, кашкавал, колбас (не лути)",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 29,
@@ -269,7 +269,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, spec",
       descriptionEn: "tomato sauce, yellow cheese, egg, pepper",
       descriptionMk : "домат сос, кашкавал, јајце, пиперка",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 30,
@@ -277,7 +277,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, mish i bluar",
       descriptionEn: "tomato sauce, yellow cheese, minced meat",
       descriptionMk : "домат сос, кашкавал, мелено месо",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 31,
@@ -285,7 +285,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, suxhuk, salame",
       descriptionEn: "tomato sauce, yellow cheese, sausage, salami",
       descriptionMk : "домат сос, кашкавал, колбас, салам",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 32,
@@ -293,7 +293,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, kërpudha",
       descriptionEn: "tomato sauce, yellow cheese, mushrooms",
       descriptionMk : "домат сос, кашкавал, печурки",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 33,
@@ -301,7 +301,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, kërpudha, salame",
       descriptionEn: "tomato sauce, yellow cheese, mushrooms, salami",
       descriptionMk : "домат сос, кашкавал, печурки, салам",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 34,
@@ -309,7 +309,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, rukolla, parmezan",
       descriptionEn: "tomato sauce, yellow cheese, arugula, parmesan",
       descriptionMk : "домат сос, кашкавал, рукола, пармезан",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 35,
@@ -317,7 +317,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, tuna",
       descriptionEn: "tomato sauce, yellow cheese, tuna",
       descriptionMk : "домат сос, кашкавал, туна",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 36,
@@ -325,7 +325,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, tuna, kërpudha",
       descriptionEn: "tomato sauce, yellow cheese, tuna, mushrooms",
       descriptionMk : "домат сос, кашкавал, туна, печурки",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 37,
@@ -333,7 +333,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, mish thatë, suxhuk",
       descriptionEn: "tomato sauce, yellow cheese, smoked meat, sausage",
       descriptionMk : "домат сос, кашкавал, суво месо, колбас",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 38,
@@ -341,7 +341,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, qepë, spec djegës",
       descriptionEn: "tomato sauce, yellow cheese, onion, hot pepper",
       descriptionMk : "домат сос, кашкавал, кромид, лута пиперка",
-      price: "240/300"
+      price: "280/350"
     },
     {
       id: 39,
@@ -349,7 +349,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, suxhuk,qepë, ullinj",
       descriptionEn: "tomato sauce, yellow cheese, sausage, onion, olives",
       descriptionMk : "домат сос, кашкавал, колбас, кромид, маслинки",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 40,
@@ -357,7 +357,7 @@ export const menuData = {
       description : "sos domatesh, kačkaval, sallam, qepë, spec",
       descriptionEn : "tomato sauce, yellow cheese, salami, onion, pepper",
       descriptionMk : "домат сос, кашкавал, салам, кромид, пиперка",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 41,
@@ -365,7 +365,7 @@ export const menuData = {
       description : "sos domatesh, kačkaval, mish i thatë, tuna",
       descriptionEn : "tomato sauce, yellow cheese, smoked meat, tuna",
       descriptionMk : "домат сос, кашкавал, суво месо, туна",
-      price: "300/360"
+      price: "280/350"
     },
     {
       id: 42,
@@ -373,7 +373,7 @@ export const menuData = {
       description : "sos domatesh, kačkaval, ullinj,sheri,spec djegës,lëng hudre",
       descriptionEn : "tomato sauce, yellow cheese, olives,cherry,hot pepper,garlic sauce",
       descriptionMk : "домат сос, кашкавал, маслинки, шери, лута пиперка, лук сос",
-      price : "280/340"
+      price: "280/350"
     },
     {
       id : 43,
@@ -381,7 +381,7 @@ export const menuData = {
       description : "sos domatesh, kačkaval, suxhuk, kërpudha",
       descriptionEn : "tomato sauce, yellow cheese, sausage, mushrooms",
       descriptionMk : "домат сос, кашкавал, колбас, печурки",
-      price : "280/340"
+      price: "280/350"
     },
     {
       id: 44,
@@ -389,7 +389,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, mish i thatë",
       descriptionEn: "tomato sauce, yellow cheese, smoked meat",
       descriptionMk : "домат сос, кашкавал, суво месо",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 45,
@@ -397,7 +397,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, kërpudha, mish i thatë",
       descriptionEn: "tomato sauce, yellow cheese, mushrooms, smoked meat",
       descriptionMk : "домат сос, кашкавал, печурки, суво месо",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 46,
@@ -405,7 +405,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, zeleninçuk, peçurka",
       descriptionEn: "tomato sauce, yellow cheese, vegetables, mushrooms",
       descriptionMk : "домат сос, кашкавал, зеленчук, печурки",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 47,
@@ -422,7 +422,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, fruta deti",
       descriptionEn: "tomato sauce, yellow cheese, seafood",
       descriptionMk : "домат сос, кашкавал, морски плодови",
-      price: "350/400"
+      price: "280/350"
     },
     {
       id: 49,
@@ -430,7 +430,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, tuna, sherri, ullinj",
       descriptionEn: "tomato sauce, yellow cheese, tuna, cherry, olives",
       descriptionMk : "домат сос, кашкавал, туна, шери, маслинки",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 50,
@@ -438,7 +438,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, mish pule, sherri, spec djegës",
       descriptionEn: "tomato sauce, yellow cheese, chicken meat, cherry, hot pepper",
       descriptionMk : "домат сос, кашкавал, пилешко месо, шери, лута пиперка",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 51,
@@ -447,7 +447,7 @@ export const menuData = {
       description: "sos domatesh, kačkaval, sherri, ullinj, djathë cope, spec jo djegës",
       descriptionEn: "tomato sauce, yellow cheese, cherry, olives, cow cheese, mild pepper",
       descriptionMk : "домат сос, кашкавал, шери, маслинки, сирење, блага пиперка",
-      price: "280/340"
+      price: "280/350"
     },
     {
       id: 52,
@@ -465,20 +465,20 @@ export const menuData = {
       description: "qoftëmeci, mish viçi, gjizël sharri",
       descriptionEn: "beef meat, chicken fillet, sharri plate",
       descriptionMk : "говедско месо, пилешко месо, шарска плата",
-      price: "850",
+      price: "900",
       featured: true
     },
     {
       id: 54,
       name: "Stek pulë / Пилешки стек",
       nameEn: "Chicken Steak",
-      price: "280/350",
+      price: "300/400",
     },
     {
       id: 55,
       name: "Pleskavicë / Плескавица",
       nameEn: "Pleskavic",
-      price: "200/280"
+      price: "220/300"
     },
     {
       id: 56,
@@ -500,24 +500,36 @@ export const menuData = {
       id: 58,
       name: "Mish viçi / Говедско месо",
       nameEn: "Beef",
-      price: "550/850"
+      price: "600/900"
     },
     
     {
       id: 59,
       name: "Biftek viçi / Говедски бифтек",
       nameEn: "Beefsteak",
-      price: "1200"
+      price: "1300"
     },
     {
       id: 60,
+      name: "Kotlet viçi / Телешки котлет",
+      nameEn: "Veal cutlet",
+      price: "500/900"
+    },
+    {
+      id: 61,
+      name: "Gishta Pule",
+      nameEn: "Chicken Fingers",
+      price: "250"
+    },
+    {
+      id: 62,
       nameEn: "T-Bone Steak",
       price: "Special Price",
       priceMk: "Специјална цена",
       priceAl: "Çmim Special"
     },
     {
-      id: 61,
+      id: 63,
       nameEn: "Cordon Bleu", 
       description: "mish pule i mbështjellur me djathë",
       descriptionMk : "пилешко месо завиткано со сирење",

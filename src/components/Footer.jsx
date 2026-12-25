@@ -31,7 +31,7 @@ const {t} = useTranslation();
             <div className="flex items-center space-x-2 mb-6">
               <div className="bg-gradient-to-b from-black-600 to-black-500 p-2 rounded-full">
                 {/* <Utensils className="h-8 w-8 text-white" /> */}
-                <img src={logo} className='h-18 w-18' />
+                <img src={logo} alt="Shpendi logo" className='h-18 w-18' />
               </div>
               <span className="text-3xl font-bold bg-gradient-to-r from-red-500 to-red-400 bg-clip-text text-transparent">
                 Shpendi
@@ -44,14 +44,14 @@ const {t} = useTranslation();
             {/* Social media */}
             <div className="flex space-x-4">
               <a
-                href="#"
+                href="https://www.instagram.com/shpendirestaurant/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
                 className="bg-gradient-to-r from-red-600 to-red-500 p-3 rounded-full hover:scale-110 transition-transform duration-300 group"
                 aria-label="Instagram"
               >
                 <Instagram className="h-5 w-5 text-white" />
               </a>
               <a
-                href="https://www.facebook.com/shpendipizzeria/"
+                href="https://www.facebook.com/shpendipizzeria/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
                 className="bg-gradient-to-r from-red-600 to-red-500 p-3 rounded-full hover:scale-110 transition-transform duration-300 group"
                 aria-label="Facebook"
                 target='_blank'
@@ -159,7 +159,7 @@ const {t} = useTranslation();
               <span>© {currentYear} Shpendi Restaurant. All rights reserved.</span>
             </div>
             <div className='flex items-center space-x-2 text-gray-400 text-sm'>
-              <span>Produced by <span className='text-red-400'><a href="https://www.linkedin.com/in/zeqirxheladini/" target='_blank'>Zeqir Xheladini</a></span></span>
+              <span>Produced by <span className='text-red-400'>Zeqir Xheladini</span></span>
             </div>
             <div className="flex items-center space-x-2 text-gray-400 text-sm">
               <span>{t("footer.paragraph")}</span>

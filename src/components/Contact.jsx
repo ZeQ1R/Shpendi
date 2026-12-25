@@ -71,7 +71,7 @@ function Contact()  {
               <div className="space-y-6">
                 
                 <div className="flex items-start space-x-4 group">
-                    <a href="https://maps.app.goo.gl/7BRyxjdFzVZVLEXP7" target='_blank' className="flex items-start space-x-4 group">
+                    <a href="https://maps.app.goo.gl/7BRyxjdFzVZVLEXP7" target='_blank' rel="noopener noreferrer" className="flex items-start space-x-4 group">
                   <div className="bg-gradient-to-r from-red-600 to-red-500 p-3 rounded-full group-hover:scale-110 transition-transform duration-300">
                     <MapPin className="h-6 w-6 text-white" />
                   </div>
@@ -128,13 +128,13 @@ function Contact()  {
               <h3 className="text-2xl font-bold text-white mb-6">{t("contact.follow")}</h3>
               <div className="flex space-x-4">
                 <a
-                  href="#"
+                  href="https://www.instagram.com/shpendirestaurant/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
                   className="bg-gradient-to-r from-red-600 to-red-500 p-3 rounded-full hover:scale-110 transition-transform duration-300 group"
                 >
                   <Instagram className="h-6 w-6 text-white" />
                 </a>
                 <a
-                  href="https://www.facebook.com/shpendipizzeria/"
+                  href="https://www.facebook.com/shpendipizzeria/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
                   className="bg-gradient-to-r from-red-600 to-red-500 p-3 rounded-full hover:scale-110 transition-transform duration-300 group"
                 >
                   <Facebook className="h-6 w-6 text-white" />

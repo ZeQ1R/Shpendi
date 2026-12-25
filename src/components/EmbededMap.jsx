@@ -16,7 +16,7 @@ function EmbededMap() {
         }}
         allowFullScreen
         loading="lazy"
-        referrerPolicy="no-referrer-when-downgrade"
+        referrerPolicy="strict-origin-when-cross-origin"
       ></iframe>
     </div>
   );
