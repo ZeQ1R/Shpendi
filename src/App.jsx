@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
+import { Analytics } from '@vercel/analytics/react';
 import './App.css';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -28,6 +29,7 @@ function App() {
           } />
         </Routes>
       </Router>
+      <Analytics />
     </div>
   );
 }
